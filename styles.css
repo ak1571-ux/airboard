@@ -1,0 +1,103 @@
+/* BEGIN Enes Veliu. */
+body {
+  background: #f2f6fa;
+  color: #152542;
+}
+
+.navbar, .airport-header {
+  background-color: #102644;
+  color: #fff;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  letter-spacing: .025em;
+}
+
+.brand-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  background: #b5f1ef;
+  color: #0a3c4b;
+  border-radius: .55rem;
+  margin-right: .25rem;
+}
+
+.airport-header {
+  background-image: radial-gradient(ellipse at 92% 15%, #205c70, transparent 65%);
+  border-top: 4px solid #63ded5;
+}
+
+.eyebrow {
+  color: #b5f1ef;
+  font-size: .78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .14em;
+}
+
+.hero-description {
+  color: #d7e6f3;
+}
+
+#search-choices:not(:empty) {
+  margin-top: .5rem;
+}
+
+#airport-location {
+  color: #135665 !important;
+  font-weight: 600;
+  letter-spacing: .03em;
+}
+
+.card {
+  border-color: #dbe5ef;
+  border-radius: .9rem;
+}
+
+.table thead th {
+  background-color: #edf4fa;
+  color: #213858;
+}
+
+#airport-map {
+  height: 270px;
+  background: #e7eef5;
+}
+
+.airline-logo {
+  object-fit: contain;
+  width: 48px;
+  height: 24px;
+  flex: 0 0 48px;
+}
+
+#flight-rows th, #flight-rows td {
+  padding-block: .8rem;
+}
+
+#flight-rows th, #flight-rows td:nth-child(n+3) {
+  white-space: nowrap;
+}
+
+#flight-rows th {
+  min-width: 10rem;
+}
+
+#flight-rows .board-message {
+  white-space: normal;
+}
+
+.btn-group .btn[aria-pressed="true"] {
+  background-color: var(--bs-primary);
+  color: #fff;
+}
+
+@media (min-width: 1200px) {
+  #airport-map {
+    height: 305px;
+  }
+}
+/* END Enes Veliu. */
